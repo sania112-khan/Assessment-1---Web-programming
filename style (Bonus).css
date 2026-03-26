@@ -1,0 +1,60 @@
+/* Page styling */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* Main container */
+.game-container{
+    text-align:center;
+    background:rgba(0,0,0,0.3);
+    padding:30px;
+    border-radius:10px;
+    width:350px;
+}
+
+/* RGB text */
+#rgbValue{
+    margin:10px 0;
+}
+
+/* Colour boxes */
+.colors{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+}
+
+/* Individual colour square */
+.colorBox{
+    width:90px;
+    height:90px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover effect */
+.colorBox:hover{
+    transform:scale(1.1);
+}
+
+/* Restart button */
+button{
+    padding:10px 15px;
+    border:none;
+    background:#ffffff;
+    color:#333;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Button hover */
+button:hover{
+    background:#ddd;
+}
